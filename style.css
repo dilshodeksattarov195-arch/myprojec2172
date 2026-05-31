@@ -1,0 +1,8 @@
+body { background: #7e1e02; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 53px; display: flex; }
+.block-metrics-0 { color: #c4ebea; font-size: 20px; margin-bottom: 5px; }
+.block-token-1 { color: #f16c8b; font-size: 15px; margin-bottom: 5px; }
+.block-logger-2 { color: #859646; font-size: 15px; margin-bottom: 5px; }
+.block-email-3 { color: #489293; font-size: 12px; margin-bottom: 5px; }
+.block-validator-4 { color: #8b8135; font-size: 16px; margin-bottom: 5px; }
+.block-config-5 { color: #28aad; font-size: 15px; margin-bottom: 5px; }
